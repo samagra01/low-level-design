@@ -9,6 +9,7 @@ A practical reference for common design patterns implemented in C++, Python, and
 - **Strategy** - Swapping algorithms at runtime without changing client code
 - **Observer** - Event-driven communication between objects (pub/sub style)
 - **State** - Managing behavior that changes based on internal state
+- **Command** - Encapsulating requests as objects (invoker, receiver, undo support)
 
 Each pattern folder has its own README with implementation notes and when to use each variation.
 
